@@ -1,0 +1,226 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f2f2f2;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #1aa6a6, #1fb5b5);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffc107;
+}
+
+/* =========================
+   HERO
+========================= */
+/* =========================
+   HERO (BACKGROUND IMAGE)
+========================= */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background:
+    linear-gradient(rgba(26, 166, 166, 0.7), rgba(15, 143, 143, 0.7)),
+    url("foto.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-primary {
+  background: #ffc107;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #f4c20d;
+  transform: translateY(-2px);
+}
+
+.btn-primary:active {
+  transform: scale(0.95);
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin: 10px 0 20px;
+  background: #1aa6a6;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #0f8f8f;
+}
+
+/* =========================
+   SOP SECTION
+========================= */
+.sop-section {
+  padding: 60px 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.sop-section h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 28px;
+}
+
+/* =========================
+   GRID SOP
+========================= */
+.sop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* =========================
+   SOP CARD (BESAR)
+========================= */
+.sop-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.sop-card:hover {
+  transform: translateY(-5px);
+}
+
+.sop-card h3 {
+  color: #0f8f8f;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.sop-card p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* =========================
+   PDF VIEWER
+========================= */
+.sop-card iframe {
+  width: 100%;
+  height: 600px;
+  border-radius: 15px;
+  border: 2px solid #ddd;
+  background: #ffffff;
+  margin-top: 15px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1aa6a6;
+  color: white;
+  margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1024px) {
+  .sop-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+/* Center item terakhir jika jumlah ganjil */
+.sop-card:last-child {
+  grid-column: span 2;
+  max-width: 600px;
+  margin: 0 auto;
+}
