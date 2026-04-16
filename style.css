@@ -50,11 +50,37 @@ body {
   color: #ffc107;
 }
 
+/* HAMBURGER MENU */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger Animation - Active State */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
 /* =========================
-   HERO
-========================= */
-/* =========================
-   HERO (BACKGROUND IMAGE)
+   HERO (IMAGE + OVERLAY)
 ========================= */
 .hero {
   height: 90vh;
@@ -147,7 +173,7 @@ body {
 }
 
 /* =========================
-   SOP CARD (BESAR)
+   SOP CARD
 ========================= */
 .sop-card {
   background: #ffffff;
@@ -185,6 +211,15 @@ body {
 }
 
 /* =========================
+   CENTER LAST CARD (DESKTOP ONLY)
+========================= */
+.sop-card:last-child {
+  grid-column: span 2;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* =========================
    FOOTER
 ========================= */
 footer {
@@ -205,22 +240,74 @@ footer {
 }
 
 @media (max-width: 768px) {
+  /* NAVBAR */
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: linear-gradient(90deg, #1aa6a6, #1fb5b5);
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .nav-links.active {
+    max-height: 200px;
+    padding: 20px 0;
+  }
+
+  .nav-links li {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav-links li:last-child {
+    border-bottom: none;
+  }
+
+  /* HERO */
+  .hero {
+    height: auto;
+    padding: 80px 20px;
+  }
+
   .hero-content h1 {
-    font-size: 30px;
+    font-size: 28px;
   }
 
   .hero-content p {
-    font-size: 16px;
+    font-size: 15px;
   }
 
-  .navbar {
-    flex-direction: column;
-    gap: 10px;
+  /* SOP */
+  .sop-section {
+    padding: 40px 20px;
   }
-}
-/* Center item terakhir jika jumlah ganjil */
-.sop-card:last-child {
-  grid-column: span 2;
-  max-width: 600px;
-  margin: 0 auto;
+
+  .sop-card {
+    padding: 20px;
+  }
+
+  /* PDF */
+  .sop-card iframe {
+    height: 400px;
+  }
+
+  /* FIX LAST CARD */
+  .sop-card:last-child {
+    grid-column: span 1;
+    max-width: 100%;
+  }
 }
