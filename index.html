@@ -3,152 +3,223 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SOP Learning Center</title>
+    <title>Educourse.id | SOP Digital Learning Center</title>
+    <meta
+      name="description"
+      content="Portal SOP Digital Administrasi Pemasaran terintegrasi untuk Educourse.id Cabang Bandung."
+    />
 
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
       rel="stylesheet"
     />
   </head>
   <body>
-    <!-- NAVBAR -->
-    <nav class="navbar">
-      <div class="logo">Educourse</div>
-      <div class="hamburger" id="hamburger">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#dashboard" aria-label="Educourse.id SOP Digital Learning Center">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>Educourse.id</strong>
+          <small>SOP Digital Learning Center</small>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menuButton" type="button" aria-label="Buka navigasi">
         <span></span>
         <span></span>
         <span></span>
-      </div>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#sop">SOP</a></li>
-      </ul>
-    </nav>
+      </button>
 
-    <!-- HERO -->
-    <section id="home" class="hero">
-      <div class="hero-content">
-        <h1>SOP Learning Center</h1>
-        <p>Akses SOP dengan mudah dan langsung dibaca</p>
-        <button class="btn-primary" onclick="scrollToSOP()">Lihat SOP</button>
-      </div>
-    </section>
+      <nav class="nav" id="mainNav">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#sop-catalog">5 SOP</a>
+        <a href="#document-control">Kontrol Dokumen</a>
+        <a href="#knowledge-base">Resources</a>
+      </nav>
+    </header>
 
-    <!-- SOP SECTION -->
-    <section id="sop" class="sop-section">
-      <h2>Daftar SOP</h2>
-
-      <div class="sop-grid">
-        <!-- CARD 1 -->
-        <div class="sop-card">
-          <h3>SOP 1</h3>
+    <main id="app" class="app-shell">
+      <section id="dashboard" class="panel hero-panel">
+        <div class="hero-copy">
+          <div class="eyebrow">Perancangan Sistem SOP Digital Administrasi Pemasaran</div>
+          <h1>Dashboard utama untuk pembelajaran, pengelolaan dokumen, dan kontrol SOP Educourse.id.</h1>
           <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias,
-            voluptas accusamus deserunt nam minima commodi veniam quae
-            consectetur dignissimos, ipsum dolore ratione atque ullam, adipisci
-            et sunt. Nemo, omnis porro!
+            Portal ini dirancang sebagai pusat pembelajaran SOP Digital Learning Center yang menghubungkan
+            dokumen, flowchart prosedur, pelatihan internal, dan sumber daya administrasi pemasaran dalam satu
+            pengalaman yang mudah dipakai oleh staf non-teknis.
           </p>
 
-          <a
-            href="https://drive.google.com"
-            target="_blank"
-            class="btn-secondary"
-          >
-            🔗 Open Template
-          </a>
+          <div class="hero-actions">
+            <a class="button primary" href="#sop-catalog">Lihat 5 SOP Utama</a>
+            <a class="button secondary" href="#knowledge-base">Buka Knowledge Base</a>
+          </div>
 
-          <iframe data-src="pdf/1.pdf"></iframe>
+          <div class="hero-meta">
+            <div>
+              <span>Fokus</span>
+              <strong>Administrasi Pemasaran Terintegrasi</strong>
+            </div>
+            <div>
+              <span>Lokasi Implementasi</span>
+              <strong>Educourse.id Cabang Bandung</strong>
+            </div>
+            <div>
+              <span>Target</span>
+              <strong>Learning Center + SOP Management Foundation</strong>
+            </div>
+          </div>
         </div>
 
-        <!-- CARD 2 -->
-        <div class="sop-card">
-          <h3>SOP 2</h3>
+        <aside class="hero-card spotlight-card">
+          <div class="card-heading">
+            <span class="card-kicker">Announcement</span>
+            <h2>Update terbaru SOP</h2>
+          </div>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
-            alias molestiae, ab voluptatum at iure fuga autem tempore error et
-            veritatis aspernatur porro dolorum eveniet tenetur itaque animi hic
-            assumenda. kedua.
+            Versi awal portal menampilkan alur digitalisasi SOP, template form, dan pengendalian dokumen untuk
+            mendukung sosialisasi internal dan onboarding staf pemasaran.
           </p>
+          <ul class="check-list">
+            <li>5 SOP utama sudah dipetakan sebagai halaman khusus.</li>
+            <li>Flowchart interaktif memuat langkah, penanggung jawab, dan output.</li>
+            <li>Dokumentasi sosialisasi dan materi pelatihan tersedia di portal.</li>
+          </ul>
+        </aside>
+      </section>
 
-          <a
-            href="https://drive.google.com"
-            target="_blank"
-            class="btn-secondary"
-          >
-            🔗 Open Template
-          </a>
+      <section class="panel stats-panel" aria-label="Statistik implementasi SOP">
+        <article>
+          <strong>5</strong>
+          <span>SOP inti</span>
+        </article>
+        <article>
+          <strong>6</strong>
+          <span>Quick access tools</span>
+        </article>
+        <article>
+          <strong>4</strong>
+          <span>Status control versi</span>
+        </article>
+        <article>
+          <strong>1</strong>
+          <span>Portal terpadu</span>
+        </article>
+      </section>
 
-          <iframe data-src="pdf/2.pdf"></iframe>
-        </div>
-
-        <!-- CARD 3 -->
-        <div class="sop-card">
-          <h3>SOP 3</h3>
+      <section id="sop-catalog" class="panel section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-label">SOP Navigator</span>
+            <h2>Menu navigasi ke 5 SOP utama</h2>
+          </div>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
-            alias molestiae, ab voluptatum at iure fuga autem tempore error et
-            veritatis aspernatur porro dolorum eveniet tenetur itaque animi hic
-            assumenda. ketiga.
+            Setiap SOP tersedia sebagai halaman khusus dengan ringkasan, metadata dokumen, flowchart interaktif,
+            template, FAQ, troubleshooting, dan kontak PIC.
           </p>
-
-          <a
-            href="https://drive.google.com"
-            target="_blank"
-            class="btn-secondary"
-          >
-            🔗 Open Template
-          </a>
-
-          <iframe data-src="pdf/3.pdf"></iframe>
         </div>
+        <div id="sopCatalog" class="catalog-grid"></div>
+      </section>
 
-        <!-- CARD 4 -->
-        <div class="sop-card">
-          <h3>SOP 4</h3>
+      <section class="panel quick-access-panel">
+        <div class="section-head compact">
+          <div>
+            <span class="section-label">Quick Access</span>
+            <h2>Akses cepat ke instrumen operasional</h2>
+          </div>
+          <p>Shortcut untuk dokumen dan dashboard yang paling sering dipakai dalam operasional pemasaran.</p>
+        </div>
+        <div id="quickAccessGrid" class="resource-grid"></div>
+      </section>
+
+      <section class="panel documentation-panel">
+        <div class="section-head compact">
+          <div>
+            <span class="section-label">Dokumentasi Implementasi</span>
+            <h2>Sosialisasi dan pelatihan SOP</h2>
+          </div>
+          <p>Ruang untuk dokumentasi workshop, notulen pelatihan, dan bukti adopsi prosedur.</p>
+        </div>
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <span>01</span>
+            <h3>Workshop pengenalan SOP</h3>
+            <p>Materi penjelasan alur kerja digital, tujuan implementasi, dan dampaknya pada administrasi pemasaran.</p>
+          </article>
+          <article class="timeline-card">
+            <span>02</span>
+            <h3>Pelatihan penggunaan template</h3>
+            <p>Simulasi pengisian form, upload bukti, dan pemanfaatan folder arsip digital terstruktur.</p>
+          </article>
+          <article class="timeline-card">
+            <span>03</span>
+            <h3>Uji coba SOP dan umpan balik</h3>
+            <p>Evaluasi user experience, validasi alur approval, dan daftar perbaikan sebelum finalisasi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="document-control" class="panel section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Document Governance</span>
+            <h2>Fitur pengendalian dokumen</h2>
+          </div>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
-            alias molestiae, ab voluptatum at iure fuga autem tempore error et
-            veritatis aspernatur porro dolorum eveniet tenetur itaque animi hic
-            assumenda. keempat.
+            Portal menampilkan konsep revision history, changelog, version control, dan metadata untuk membantu
+            pembelajaran pengelolaan dokumen yang tertib.
           </p>
-
-          <a
-            href="https://drive.google.com"
-            target="_blank"
-            class="btn-secondary"
-          >
-            🔗 Open Template
-          </a>
-
-          <iframe data-src="pdf/4.pdf"></iframe>
         </div>
-
-        <!-- CARD 5 -->
-        <div class="sop-card">
-          <h3>SOP 5</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
-            alias molestiae, ab voluptatum at iure fuga autem tempore error et
-            veritatis aspernatur porro dolorum eveniet tenetur itaque animi hic
-            assumenda. kelima.
-          </p>
-
-          <a
-            href="https://drive.google.com"
-            target="_blank"
-            class="btn-secondary"
-          >
-            🔗 Open Template
-          </a>
-
-          <iframe data-src="pdf/5.pdf"></iframe>
+        <div class="governance-grid">
+          <article class="governance-card">
+            <h3>Version Control</h3>
+            <div class="status-tags">
+              <span>Draft</span>
+              <span>Review</span>
+              <span>Final</span>
+              <span>Signed</span>
+            </div>
+            <p>Setiap dokumen SOP dapat mengikuti status rilis yang jelas agar mudah dilacak oleh tim administratif.</p>
+          </article>
+          <article class="governance-card">
+            <h3>Metadata Dokumen</h3>
+            <ul class="info-list">
+              <li><strong>Nomor Dokumen:</strong> format unik per SOP</li>
+              <li><strong>Tanggal Terbit:</strong> saat versi final dipublikasikan</li>
+              <li><strong>Tanggal Revisi:</strong> rekam perubahan terakhir</li>
+              <li><strong>Penanggung Jawab:</strong> PIC administrasi pemasaran</li>
+            </ul>
+          </article>
+          <article class="governance-card">
+            <h3>Revision History</h3>
+            <div class="mini-timeline">
+              <div><span>v0.1</span><p>Draft awal untuk validasi internal.</p></div>
+              <div><span>v0.5</span><p>Review dengan perbaikan alur dan form.</p></div>
+              <div><span>v1.0</span><p>Finalisasi dan tanda tangan otorisasi.</p></div>
+            </div>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <footer>
-      <p>© 2026 SOP Learning Center</p>
+      <section id="knowledge-base" class="panel section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Knowledge Base</span>
+            <h2>Pusat pembelajaran SOP & resources</h2>
+          </div>
+          <p>Dirancang untuk membantu staf memahami SOP melalui panduan singkat, video, template, dan user guide.</p>
+        </div>
+        <div id="resourceGrid" class="resource-grid large"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Educourse.id SOP Digital Learning Center | Tugas Akhir Administrasi Bisnis</p>
     </footer>
 
     <script src="script.js"></script>
